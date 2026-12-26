@@ -1,12 +1,11 @@
 {
-  "build": 518130,
-  "version": "2026.12.26.1930",
+  "build": 518135,
+  "version": "2026.12.26.1935",
   "size": "0.8 MB",
   "minNative": 0,
-  "url": "https://github.com/abhisekofficial31-bot/gocampus-downloads/releases/download/ota-518130/bundle.zip",
+  "url": "https://github.com/abhisekofficial31-bot/gocampus-downloads/releases/download/ota-518135/bundle.zip",
   "notes": [
-    "Bazaar mein sirf UPI payment",
-    "Profile mein UPI ID card",
+    "Bazaar mein 10 sample posts (sirf check ke liye)",
     "chhote fixes"
   ]
 }
