@@ -1,11 +1,12 @@
 {
-  "build": 518135,
-  "version": "2026.12.26.1935",
+  "build": 518165,
+  "version": "2026.12.26.2005",
   "size": "0.8 MB",
   "minNative": 0,
-  "url": "https://github.com/abhisekofficial31-bot/gocampus-downloads/releases/download/ota-518135/bundle.zip",
+  "checksum": "bd6954dbdb885a8cc0aff3340c92870fb17afcfaafac2d5949a6cbba805fd8ed",
+  "url": "https://github.com/abhisekofficial31-bot/gocampus-downloads/releases/download/ota-518165/bundle.zip",
   "notes": [
-    "Bazaar mein 10 sample posts (sirf check ke liye)",
+    "Update test",
     "chhote fixes"
   ]
 }
