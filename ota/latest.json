@@ -1,13 +1,11 @@
 {
-  "build": 519066,
-  "version": "2026.12.27.1106",
+  "build": 520480,
+  "version": "2026.12.28.1040",
   "size": "0.8 MB",
   "minNative": 0,
-  "checksum": "761b46e97e258f53dd3a98150b13b436c02d02e174207291e0e91858b282a868",
-  "url": "https://github.com/abhisekofficial31-bot/gocampus-downloads/releases/download/ota-519066/bundle.zip",
+  "checksum": "f4486c243c5fbf411aa6dadace3d59080805715cf1d2b34b53bc8416ad02cb51",
+  "url": "https://github.com/abhisekofficial31-bot/gocampus-downloads/releases/download/ota-520480/bundle.zip",
   "notes": [
-    "Naya Coming soon screen",
-    "Bazaar mein sirf UPI payment",
-    "chhote fixes"
+    "New: Rent a Day in the Bazaar. Ask to rent things, or put your own things up for rent."
   ]
 }
