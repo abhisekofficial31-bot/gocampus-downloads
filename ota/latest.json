@@ -1,11 +1,11 @@
 {
-  "build": 526078,
-  "version": "2027.01.01.0758",
+  "build": 526450,
+  "version": "2027.01.01.1410",
   "size": "0.8 MB",
   "minNative": 0,
-  "checksum": "31b5f1b09cd5b0d27bf8e0177fab8559af0b922e65eee46aa6c4f8ae9a5eb27a",
-  "url": "https://github.com/abhisekofficial31-bot/gocampus-downloads/releases/download/ota-526078/bundle.zip",
+  "checksum": "dbe25d55ec5c541bb7d9be38bbdb01067f42884fc41bef082586af376013a0c1",
+  "url": "https://github.com/abhisekofficial31-bot/gocampus-downloads/releases/download/ota-526450/bundle.zip",
   "notes": [
-    "Live delivery tracking in Gigs, map fix, security and speed improvements"
+    "Live delivery tracking with animated map, new background, fixes"
   ]
 }
