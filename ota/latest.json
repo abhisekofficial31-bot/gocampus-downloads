@@ -1,11 +1,11 @@
 {
-  "build": 520480,
-  "version": "2026.12.28.1040",
+  "build": 526078,
+  "version": "2027.01.01.0758",
   "size": "0.8 MB",
   "minNative": 0,
-  "checksum": "f4486c243c5fbf411aa6dadace3d59080805715cf1d2b34b53bc8416ad02cb51",
-  "url": "https://github.com/abhisekofficial31-bot/gocampus-downloads/releases/download/ota-520480/bundle.zip",
+  "checksum": "31b5f1b09cd5b0d27bf8e0177fab8559af0b922e65eee46aa6c4f8ae9a5eb27a",
+  "url": "https://github.com/abhisekofficial31-bot/gocampus-downloads/releases/download/ota-526078/bundle.zip",
   "notes": [
-    "New: Rent a Day in the Bazaar. Ask to rent things, or put your own things up for rent."
+    "Live delivery tracking in Gigs, map fix, security and speed improvements"
   ]
 }
