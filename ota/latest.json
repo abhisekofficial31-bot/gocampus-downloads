@@ -1,11 +1,11 @@
 {
-  "build": 526450,
-  "version": "2027.01.01.1410",
+  "build": 526752,
+  "version": "2027.01.01.1913",
   "size": "0.8 MB",
   "minNative": 0,
-  "checksum": "dbe25d55ec5c541bb7d9be38bbdb01067f42884fc41bef082586af376013a0c1",
-  "url": "https://github.com/abhisekofficial31-bot/gocampus-downloads/releases/download/ota-526450/bundle.zip",
+  "checksum": "6b0c753b2f436e0a6bd991f019c62da1e733b619b0312c798a95f4b77e997128",
+  "url": "https://github.com/abhisekofficial31-bot/gocampus-downloads/releases/download/ota-526752/bundle.zip",
   "notes": [
-    "Live delivery tracking with animated map, new background, fixes"
+    "New lighting background and online light"
   ]
 }
