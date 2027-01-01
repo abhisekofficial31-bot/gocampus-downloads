@@ -1,11 +1,11 @@
 {
-  "build": 526752,
-  "version": "2027.01.01.1913",
-  "size": "0.8 MB",
+  "build": 526921,
+  "version": "2027.01.01.2202",
+  "size": "0.9 MB",
   "minNative": 0,
-  "checksum": "6b0c753b2f436e0a6bd991f019c62da1e733b619b0312c798a95f4b77e997128",
-  "url": "https://github.com/abhisekofficial31-bot/gocampus-downloads/releases/download/ota-526752/bundle.zip",
+  "checksum": "da24028d720ba09f26359cec1eb24acea7d7046cb3decf43df4cdaca9aa8929f",
+  "url": "https://github.com/abhisekofficial31-bot/gocampus-downloads/releases/download/ota-526921/bundle.zip",
   "notes": [
-    "New lighting background and online light"
+    "Online light toggle, offline rules, favicon"
   ]
 }
