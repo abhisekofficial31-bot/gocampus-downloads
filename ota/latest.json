@@ -1,11 +1,11 @@
 {
-  "build": 527463,
-  "version": "2027.01.02.0703",
+  "build": 527743,
+  "version": "2027.01.02.1143",
   "size": "0.9 MB",
   "minNative": 0,
-  "checksum": "3369944e4a0c222d0db0e52e9cd28af3f8746130be62646b2382e0da15b1bae6",
-  "url": "https://github.com/abhisekofficial31-bot/gocampus-downloads/releases/download/ota-527463/bundle.zip",
+  "checksum": "f7ac9f1f2a5e8c64bd46338386cb3b7541c44617e1adc90f7103333d818c90a5",
+  "url": "https://github.com/abhisekofficial31-bot/gocampus-downloads/releases/download/ota-527743/bundle.zip",
   "notes": [
-    "Mandatory live location for accepted gigs, overdue gig handling"
+    "Tracking now accepts weak GPS accuracy"
   ]
 }
