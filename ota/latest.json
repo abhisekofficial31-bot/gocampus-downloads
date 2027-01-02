@@ -1,11 +1,11 @@
 {
-  "build": 526921,
-  "version": "2027.01.01.2202",
+  "build": 527463,
+  "version": "2027.01.02.0703",
   "size": "0.9 MB",
   "minNative": 0,
-  "checksum": "da24028d720ba09f26359cec1eb24acea7d7046cb3decf43df4cdaca9aa8929f",
-  "url": "https://github.com/abhisekofficial31-bot/gocampus-downloads/releases/download/ota-526921/bundle.zip",
+  "checksum": "3369944e4a0c222d0db0e52e9cd28af3f8746130be62646b2382e0da15b1bae6",
+  "url": "https://github.com/abhisekofficial31-bot/gocampus-downloads/releases/download/ota-527463/bundle.zip",
   "notes": [
-    "Online light toggle, offline rules, favicon"
+    "Mandatory live location for accepted gigs, overdue gig handling"
   ]
 }
